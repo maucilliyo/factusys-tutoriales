@@ -1,1 +1,6 @@
 
+[
+  { "titulo": "Cómo facturar", "descripcion": "Primera venta paso a paso", "videoId": "VI4Db9Spun0", "categoria": "Facturación", "destacado": true },
+  { "titulo": "Abrir y cerrar caja", "descripcion": "Control del turno", "videoId": "ID_VIDEO_2", "categoria": "Caja", "destacado": true },
+  { "titulo": "Notas de crédito", "descripcion": "Devolver una venta", "videoId": "ID_VIDEO_4", "categoria": "Facturación" }
+]
